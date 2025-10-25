@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "505466653891",
+    "project_id": "trivia-school",
+    "storage_bucket": "trivia-school.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:505466653891:android:3bd6633b703f31535ee676",
+        "android_client_info": {
+          "package_name": "eyal.yanko.triviaschool"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFwJWZzhCZ3ivQ6WdDOVRV7vqjk5nFC4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
