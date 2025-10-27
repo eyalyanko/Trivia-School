@@ -9,6 +9,7 @@
     android:background="#85F078"
     tools:context=".RegisterActivity">
 
+    <!-- Title -->
     <TextView
         android:id="@+id/tvRegisterTitle"
         android:layout_width="wrap_content"
@@ -24,14 +25,15 @@
         android:shadowDy="3"
         android:shadowRadius="8"
         android:background="#71B86A"
+        android:paddingHorizontal="24dp"
+        android:paddingVertical="12dp"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintBottom_toTopOf="@id/etUsernameLayout"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintVertical_bias="0.2"
-        android:paddingHorizontal="24dp"
-        android:paddingVertical="12dp" />
+        app:layout_constraintVertical_bias="0.2" />
 
+    <!-- Username -->
     <com.google.android.material.textfield.TextInputLayout
         android:id="@+id/etUsernameLayout"
         android:layout_width="0dp"
@@ -53,6 +55,7 @@
             android:textColorHint="#B3FFFFFF"/>
     </com.google.android.material.textfield.TextInputLayout>
 
+    <!-- Email -->
     <com.google.android.material.textfield.TextInputLayout
         android:id="@+id/etEmailLayout"
         android:layout_width="0dp"
@@ -75,6 +78,7 @@
             android:textColorHint="#B3FFFFFF"/>
     </com.google.android.material.textfield.TextInputLayout>
 
+    <!-- Password -->
     <com.google.android.material.textfield.TextInputLayout
         android:id="@+id/etPasswordLayout"
         android:layout_width="0dp"
@@ -98,11 +102,26 @@
             android:textColorHint="#B3FFFFFF"/>
     </com.google.android.material.textfield.TextInputLayout>
 
+    <!-- Hidden Password Rules -->
+    <TextView
+        android:id="@+id/tvHiddenRules"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Password must contain letters and numbers, at least 6 characters"
+        android:textColor="@android:color/white"
+        android:visibility="gone"
+        android:textSize="14sp"
+        android:paddingTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/etPasswordLayout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Register Button -->
     <Button
         android:id="@+id/btRegister"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="40dp"
+        android:layout_marginTop="30dp"
         android:backgroundTint="#71B86A"
         android:text="Register"
         android:textSize="20sp"
@@ -111,10 +130,11 @@
         android:paddingTop="12dp"
         android:paddingRight="24dp"
         android:paddingBottom="12dp"
-        app:layout_constraintTop_toBottomOf="@id/etPasswordLayout"
+        app:layout_constraintTop_toBottomOf="@id/tvHiddenRules"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
+    <!-- Back to Login Button -->
     <Button
         android:id="@+id/btBackLogin"
         android:layout_width="wrap_content"
