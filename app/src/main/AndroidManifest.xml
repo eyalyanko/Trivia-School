@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Triviaschool">
         <activity
+            android:name=".WaitActivity"
+            android:exported="false" />
+        <activity
             android:name=".ChooseLeagueActivity"
             android:exported="false" />
         <activity
